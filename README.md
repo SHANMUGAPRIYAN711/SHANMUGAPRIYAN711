@@ -1,289 +1,536 @@
-<p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Shanmugapriyan T - Java Full-Stack Developer Banner" />
-</p>
+<!-- ========================================================= -->
 
-<h1 align="center">Hi 👋, I'm Shanmugapriyan T</h1>
+<!--                    PROFILE HEADER                         -->
 
-<h3 align="center">
-Java Full-Stack Developer | Spring Boot | Spring Security | React.js
-</h3>
+<!-- ========================================================= -->
 
-<p align="center">
-Building secure, scalable and production-oriented web applications.
-</p>
+<div align="center">
 
-<p align="center">
+<img src="./assets/banner.png" width="100%" alt="Shanmugapriyan T - Java Full-Stack Developer Banner"/>
+
+<br/><br/>
+
+# 👋 Hi, I'm Shanmugapriyan T
+
+<img
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00BFFF&center=true&vCenter=true&width=750&lines=Java+Full-Stack+Developer;Spring+Boot+Backend+Developer;Angular+Frontend+Developer;Building+Secure+RESTful+APIs;Spring+Security+%7C+JWT+%7C+RBAC;Learning+Microservices+%26+Docker"
+alt="Typing animation"
+/>
+
+<br/>
+
+### ☕ Java Full-Stack Developer | Spring Boot | Spring Security | Angular
+
+Building **secure, scalable, maintainable and production-oriented applications**.
+
+<br/>
 
 <a href="https://www.linkedin.com/in/shanmugapriyan-t-930967269/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="shanmugapriyant711@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
+<a href="mailto:shanmugapriyant711@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/SHANMUGAPRIYAN711">
-  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SHANMUGAPRIYAN711&label=PROFILE+VIEWS&color=00bfff&style=for-the-badge"/>
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
+
+```java
+public class Developer {
+
+    private final String name = "Shanmugapriyan T";
+
+    private final String role =
+            "Java Full-Stack Developer";
+
+    private final String backend =
+            "Spring Boot";
+
+    private final String frontend =
+            "Angular";
+
+    private final String database =
+            "PostgreSQL";
+
+    private final String currentFocus =
+            "Microservices, Docker and Cloud Deployment";
+
+    public void build() {
+
+        System.out.println(
+            "Building secure, scalable and maintainable applications"
+        );
+
+    }
+}
+```
 
 * 🎓 Computer Science and Engineering student
-* 💻 Focused on Java Full-Stack and Backend Development
-* ⚙️ Building RESTful APIs using Spring Boot
-* 🔐 Working with Spring Security, JWT Authentication and Role-Based Access Control
-* 🗄️ Experience with PostgreSQL, MySQL and MongoDB
-* 🌱 Currently exploring Microservices, Docker and Cloud Deployment
-* 🎯 Target Roles: Software Engineer, Java Developer and Backend Developer
+* ☕ Focused on **Java Full-Stack and Backend Development**
+* ⚙️ Building RESTful APIs using **Spring Boot**
+* 🔐 Implementing **Spring Security, JWT Authentication and RBAC**
+* 🅰️ Developing frontend applications with **Angular**
+* 🗄️ Working with **PostgreSQL, MySQL and MongoDB**
+* 🐳 Exploring **Microservices, Docker and Cloud Deployment**
+* 🎯 Target Roles: **Software Engineer | Java Developer | Backend Developer**
 
 ---
 
-## 🛠️ Technical Skills
+# 🛠️ Technical Skills
 
-| Category      | Technologies                                           |
-| ------------- | ------------------------------------------------------ |
-| **Languages** | Java, JavaScript, SQL                                  |
-| **Backend**   | Spring Boot, Spring Security, JWT, Node.js, Express.js |
-| **Frontend**  | HTML5, CSS3, JavaScript, React.js, Angular             |
-| **Databases** | PostgreSQL, MySQL, MongoDB                             |
-| **Tools**     | Git, GitHub, Postman, Docker, IntelliJ IDEA, VS Code   |
-| **Concepts**  | REST API, OOP, DBMS, DSA, MVC, Microservices           |
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,js,ts&theme=dark"/>
+
+<br/><br/>
+
+### ⚙️ Backend Engineering
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
+
+<br/>
+
+`Spring Boot` • `Spring Security` • `JWT` • `REST APIs`
+`Spring Data JPA` • `Hibernate` • `Node.js` • `Express.js`
+
+<br/>
+
+### 🅰️ Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular&theme=dark"/>
+
+<br/>
+
+`Angular` • `TypeScript` • `HTML5` • `CSS3`
+`Responsive Design` • `REST API Integration`
+
+<br/>
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark"/>
+
+<br/><br/>
+
+### 🔧 Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,idea,vscode,maven&theme=dark"/>
+
+</div>
 
 ---
 
-## 🎯 Core Competencies
+# 🎯 Core Competencies
 
 <table>
+
 <tr>
+
 <td width="50%" valign="top">
 
-### ⚙️ Backend Development
+<h3 align="center">⚙️ Backend Development</h3>
 
-* RESTful API Development
-* Spring Boot
-* Layered Architecture
-* Controller-Service-Repository Pattern
-* DTO and Entity Mapping
-* Input Validation
-* Global Exception Handling
+<ul>
+<li>RESTful API Development</li>
+<li>Spring Boot Application Development</li>
+<li>Layered Architecture</li>
+<li>Controller → Service → Repository Pattern</li>
+<li>DTO and Entity Mapping</li>
+<li>Request Validation</li>
+<li>Global Exception Handling</li>
+</ul>
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🔐 Application Security
+<h3 align="center">🔐 Application Security</h3>
 
-* Spring Security
-* JWT Authentication
-* BCrypt Password Encoding
-* Role-Based Access Control
-* Stateless Authentication
-* Security Filter Chain
+<ul>
+<li>Spring Security</li>
+<li>JWT Authentication</li>
+<li>BCrypt Password Encoding</li>
+<li>Role-Based Access Control</li>
+<li>Stateless Authentication</li>
+<li>Security Filter Chain</li>
+<li>Protected REST Endpoints</li>
+</ul>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
-### 🗄️ Database Development
+<h3 align="center">🗄️ Database Development</h3>
 
-* PostgreSQL
-* MySQL
-* MongoDB
-* Spring Data JPA
-* Hibernate ORM
-* Entity Relationships
-* SQL Query Development
+<ul>
+<li>PostgreSQL</li>
+<li>MySQL</li>
+<li>MongoDB</li>
+<li>Spring Data JPA</li>
+<li>Hibernate ORM</li>
+<li>Entity Relationships</li>
+<li>SQL Query Development</li>
+</ul>
 
 </td>
 
 <td width="50%" valign="top">
 
-### 💻 Frontend Integration
+<h3 align="center">🅰️ Angular Development</h3>
 
-* React.js
-* Angular
-* REST API Integration
-* Authentication Flows
-* Responsive Web Design
-* Component-Based Development
+<ul>
+<li>Component-Based Architecture</li>
+<li>TypeScript</li>
+<li>Services and Dependency Injection</li>
+<li>Angular Routing</li>
+<li>Reactive Forms</li>
+<li>HTTP Client</li>
+<li>REST API Integration</li>
+</ul>
 
 </td>
+
 </tr>
+
 </table>
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 🏦 MicroBankX
+<table>
 
-**Secure Banking Platform built with Spring Boot and Microservices Architecture**
+<tr>
 
-**Technology Stack:** Java, Spring Boot, Spring Security, JWT, PostgreSQL, Docker
+<td width="50%" valign="top">
 
-Key capabilities:
-
-* Secure authentication and authorization
-* JWT-based stateless authentication
-* Role-based access control
-* Microservices-oriented architecture
-* RESTful API development
-* Secure password storage
-
----
-
-### 🔐 Secure CRUD Application
-
-**Secure REST API demonstrating Spring Security and JWT Authentication**
-
-**Technology Stack:** Spring Boot, Spring Security, JWT, PostgreSQL
-
-Key capabilities:
-
-* User registration and authentication
-* JWT token generation and validation
-* Protected REST endpoints
-* BCrypt password encoding
-* CRUD operations
-* Layered backend architecture
-
----
-
-### 🏥 CareConnect
-
-**Full-Stack Hospital Management Platform**
-
-**Technology Stack:** React.js, Node.js, Express.js, MongoDB
-
-Key capabilities:
-
-* Patient management
-* Doctor management
-* Appointment scheduling
-* Role-based dashboards
-* REST API integration
-* Authentication and authorization
-
----
-
-### 🏠 AbodeFlow
-
-**Rental Management Platform for Tenants, Owners and Administrators**
-
-**Technology Stack:** React.js, Express.js, Node.js, MySQL
-
-Key capabilities:
-
-* Tenant management
-* Property owner workflows
-* Rent payment management
-* Maintenance request tracking
-* Role-based functionality
-
----
-
-## 💻 Technology Stack
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,js" />
-</p>
-
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
-</p>
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,angular" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
-
-### Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,idea,vscode" />
-</p>
-
----
-
-## 📊 GitHub Statistics
+<h2 align="center">🏦 MicroBankX</h2>
 
 <p align="center">
-  <img height="180em"
-       src="https://github-readme-stats.vercel.app/api?username=SHANMUGAPRIYAN711&show_icons=true&theme=tokyonight&hide_border=true" />
+<b>Secure Banking Platform</b>
 </p>
 
-<p align="center">
-  <img height="180em"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHANMUGAPRIYAN711&layout=compact&theme=tokyonight&hide_border=true" />
+<p>
+A secure banking backend platform built using Spring Boot with authentication, authorization and scalable service architecture.
 </p>
 
----
+<h4>⚡ Key Features</h4>
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=SHANMUGAPRIYAN711&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SHANMUGAPRIYAN711&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in opportunities involving Java development, Spring Boot backend development and full-stack application engineering.
-
-I'm also open to collaborating on projects involving:
-
-* Spring Boot
-* Spring Security
-* REST APIs
-* Microservices
-* React.js
-* Angular
-* Full-Stack Web Development
+<ul>
+<li>JWT Authentication</li>
+<li>Spring Security</li>
+<li>Role-Based Access Control</li>
+<li>RESTful API Architecture</li>
+<li>PostgreSQL Integration</li>
+<li>Microservices Architecture</li>
+</ul>
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/shanmugapriyan-t-930967269/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's Connect-blue?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h2 align="center">🔐 SecureCrudApplication</h2>
+
+<p align="center">
+<b>Secure REST API</b>
+</p>
+
+<p>
+Spring Boot REST API implementing secure authentication and authorization using Spring Security and JWT.
+</p>
+
+<h4>⚡ Key Features</h4>
+
+<ul>
+<li>User Registration</li>
+<li>JWT Token Generation</li>
+<li>JWT Token Validation</li>
+<li>BCrypt Password Encoding</li>
+<li>Protected CRUD Operations</li>
+<li>Layered Architecture</li>
+</ul>
+
+<p align="center">
+
+<a href="https://github.com/SHANMUGAPRIYAN711/SecureCrudApplication">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="shanmugapriyant711@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Send Email-red?style=for-the-badge&logo=gmail" />
+</p>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h2 align="center">🏥 CareConnect</h2>
+
+<p align="center">
+<b>Hospital Management Platform</b>
+</p>
+
+<p>
+A full-stack healthcare management platform supporting patients, doctors and administrators.
+</p>
+
+<h4>⚡ Key Features</h4>
+
+<ul>
+<li>Patient Management</li>
+<li>Doctor Management</li>
+<li>Appointment Scheduling</li>
+<li>Role-Based Dashboards</li>
+<li>Authentication and Authorization</li>
+<li>REST API Integration</li>
+</ul>
+
+<p align="center">
+
+<a href="https://github.com/SHANMUGAPRIYAN711/CareConnect">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h2 align="center">🏠 AbodeFlow</h2>
+
+<p align="center">
+<b>Rental Management Platform</b>
+</p>
+
+<p>
+A role-based rental management application for tenants, property owners and administrators.
+</p>
+
+<h4>⚡ Key Features</h4>
+
+<ul>
+<li>Tenant Management</li>
+<li>Owner Workflows</li>
+<li>Rent Payment Management</li>
+<li>Maintenance Request Tracking</li>
+<li>Role-Based Functionality</li>
+<li>REST API Integration</li>
+</ul>
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# 🏗️ Application Architecture
+
+```text
+                         CLIENT
+                            │
+                            ▼
+                ┌─────────────────────┐
+                │       ANGULAR       │
+                │      FRONTEND       │
+                └──────────┬──────────┘
+                           │
+                      HTTP / JSON
+                           │
+                           ▼
+                ┌─────────────────────┐
+                │     SPRING BOOT     │
+                │       REST API      │
+                └──────────┬──────────┘
+                           │
+                           ▼
+                ┌─────────────────────┐
+                │   SPRING SECURITY   │
+                │     JWT + RBAC      │
+                └──────────┬──────────┘
+                           │
+                           ▼
+                ┌─────────────────────┐
+                │    SERVICE LAYER    │
+                │    BUSINESS LOGIC   │
+                └──────────┬──────────┘
+                           │
+                           ▼
+                ┌─────────────────────┐
+                │   SPRING DATA JPA   │
+                │      HIBERNATE      │
+                └──────────┬──────────┘
+                           │
+                           ▼
+                ┌─────────────────────┐
+                │     POSTGRESQL      │
+                │       DATABASE      │
+                └─────────────────────┘
+```
+
+---
+
+# 📚 Currently Exploring
+
+<table>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h3 align="center">☕ Spring Ecosystem</h3>
+
+```text
+Spring Boot
+    │
+    ├── Spring Security
+    ├── JWT Authentication
+    ├── Microservices
+    ├── Spring Cloud Gateway
+    ├── Service Discovery
+    ├── Redis Caching
+    └── Docker
+```
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🅰️ Angular Ecosystem</h3>
+
+```text
+Angular
+    │
+    ├── Components
+    ├── Services
+    ├── Routing
+    ├── Reactive Forms
+    ├── Route Guards
+    ├── HTTP Interceptors
+    └── API Integration
+```
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img
+width="49%"
+src="https://github-readme-stats.vercel.app/api?username=SHANMUGAPRIYAN711&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+/>
+
+<img
+width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHANMUGAPRIYAN711&layout=compact&theme=tokyonight&hide_border=true"
+/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img
+src="https://streak-stats.demolab.com/?user=SHANMUGAPRIYAN711&theme=tokyonight&hide_border=true"
+/>
+
+</div>
+
+---
+
+# 📈 Contribution Activity
+
+<div align="center">
+
+<img
+width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=SHANMUGAPRIYAN711&theme=tokyo-night&hide_border=true"
+/>
+
+</div>
+
+---
+
+# 💬 Dynamic Developer Quote
+
+<div align="center">
+
+<img
+src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
+/>
+
+</div>
+
+---
+
+# 🤝 Let's Connect
+
+<div align="center">
+
+### Open to opportunities in
+
+**Java Development • Backend Engineering • Full-Stack Development**
+
+<br/>
+
+<a href="https://www.linkedin.com/in/shanmugapriyan-t-930967269/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:shanmugapriyant711@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/SHANMUGAPRIYAN711">
-  <img src="https://img.shields.io/badge/GitHub-View Projects-black?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
+<br/><br/>
 
----
+<img
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Explore+my+projects+and+repositories.;Let's+build+something+great+together!"
+/>
 
-<p align="center">
-⭐ Thanks for visiting my profile. Explore my repositories to see my latest projects and development work.
-</p>
+<br/>
+
+⭐ **Thanks for visiting my profile!**
+
+</div>
